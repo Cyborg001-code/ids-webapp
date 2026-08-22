@@ -24,7 +24,7 @@ A **local, self-contained Intrusion Detection System (IDS)** that analyzes netwo
 
 | Dashboard | Alerts Table |
 |:---:|:---:|
-| <img src="screenshots/dashboard.jpg" alt="Dashboard" width="400"> | <img src="screenshots/alerts.jpg" alt="Alerts" width="400"> |
+| <img src="screenshots/Dashboard.JPG" alt="Dashboard" width="400"> | <img src="screenshots/Alerts.JPG" alt="Alerts" width="400"> |
 | *Live traffic charts and attack statistics* | *Recent alerts with severity and confidence* |
 
 ---
@@ -49,7 +49,6 @@ A **local, self-contained Intrusion Detection System (IDS)** that analyzes netwo
 | **Packet Processing** | Scapy |
 | **Database** | SQLite (via SQLAlchemy) |
 | **Frontend** | Bootstrap 5, Chart.js |
-| **Deployment** | Docker (optional) |
 
 ---
 
@@ -133,7 +132,7 @@ ids-webapp/
 │   ├── uploads/         # Uploaded PCAPs
 │   └── ids.db           # SQLite database
 ├── logs/                # Rotating log files
-├── docker/              # Dockerfile & docker-compose (optional)
+├── screenshots/         # README screenshots
 ├── requirements.txt
 ├── run.py
 └── README.md
