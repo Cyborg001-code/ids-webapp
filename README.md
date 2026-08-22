@@ -8,15 +8,15 @@
 
 ## 🚀 Quick Overview
 
-A **local, self‑contained Intrusion Detection System (IDS)** that analyzes network traffic (PCAPs or live SPAN port) to detect malicious activities using **Machine Learning**.
+A **local, self-contained Intrusion Detection System (IDS)** that analyzes network traffic (PCAPs or live SPAN port) to detect malicious activities using **Machine Learning**.
 
 **Key Features:**
-- 📁 **Upload PCAP files** for offline analysis  
-- 🔴 **Real‑time attack detection** (DDoS, Port Scans, Brute Force)  
-- 📊 **Interactive dark‑theme dashboard** with live charts  
-- 📡 **Live capture** from network interfaces (SPAN port)  
-- 🤖 **ML models**: Random Forest, XGBoost, Isolation Forest  
-- 💾 **SQLite storage** for flows and alerts  
+- 📁 Upload PCAP files for offline analysis
+- 🔴 Real-time attack detection (DDoS, Port Scans, Brute Force)
+- 📊 Interactive dark-theme dashboard with live charts
+- 📡 Live capture from network interfaces (SPAN port)
+- 🤖 ML models: Random Forest, XGBoost, Isolation Forest
+- 💾 SQLite storage for flows and alerts
 
 ---
 
@@ -31,12 +31,12 @@ A **local, self‑contained Intrusion Detection System (IDS)** that analyzes net
 
 ## 🧠 How It Works
 
-1. **Data Ingestion**: PCAP upload or live capture via `scapy`.  
-2. **Flow Extraction**: Group packets into bidirectional flows (5‑tuple or destination‑only).  
-3. **Feature Engineering**: Compute 12+ features (packet rate, byte rate, flags, inter‑arrival times).  
-4. **Model Inference**: Pre‑trained Random Forest (tuned on CIC‑IDS2017) classifies flows as `BENIGN` or attack type.  
-5. **Alerting**: Stores alerts in SQLite with severity (low/medium/high).  
-6. **Dashboard**: Visualises statistics, attack timeline, and recent alerts with auto‑refresh.
+- **Data Ingestion** – PCAP upload or live capture via `scapy`
+- **Flow Extraction** – Group packets into bidirectional flows (5-tuple or destination-only)
+- **Feature Engineering** – Compute 12+ features (packet rate, byte rate, flags, inter-arrival times)
+- **Model Inference** – Pre-trained Random Forest (tuned on CIC-IDS2017) classifies flows as `BENIGN` or attack type
+- **Alerting** – Stores alerts in SQLite with severity (low/medium/high)
+- **Dashboard** – Visualises statistics, attack timeline, and recent alerts with auto-refresh
 
 ---
 
@@ -45,7 +45,7 @@ A **local, self‑contained Intrusion Detection System (IDS)** that analyzes net
 | Layer | Technology |
 |-------|------------|
 | **Backend** | Flask (Python) |
-| **ML** | Scikit‑learn, XGBoost |
+| **ML** | Scikit-learn, XGBoost |
 | **Packet Processing** | Scapy |
 | **Database** | SQLite (via SQLAlchemy) |
 | **Frontend** | Bootstrap 5, Chart.js |
@@ -55,55 +55,71 @@ A **local, self‑contained Intrusion Detection System (IDS)** that analyzes net
 
 ## ⚡ Quick Start
 
-### 1. Clone the repository
-```bash
-git clone https://github.com/Cyborg001-code/ids-webapp.git
-cd ids-webapp
+- **Clone the repository**
+  ```bash
+  git clone https://github.com/Cyborg001-code/ids-webapp.git
+  cd ids-webapp
+  ```
 
-### 2. Create and activate a virtual environment
-bash
-python -m venv venv
-source venv/bin/activate      # Linux/Mac
-# or
-venv\Scripts\activate          # Windows
+- **Create and activate a virtual environment**
+  ```bash
+  python -m venv venv
+  source venv/bin/activate      # Linux/Mac
+  # or
+  venv\Scripts\activate         # Windows
+  ```
 
-### 3. Install dependencies
-bash
-pip install -r requirements.txt
+- **Install dependencies**
+  ```bash
+  pip install -r requirements.txt
+  ```
 
-### 4. Run the application
-bash
-python run.py
-5. Open your browser
-text
-http://127.0.0.1:5000/dashboard/
-🧪 Testing the System
-Upload a PCAP
-Go to /upload/ and select a PCAP file.
+- **Run the application**
+  ```bash
+  python run.py
+  ```
 
-The system extracts flows, runs predictions, and displays results.
+- **Open your browser**
+  ```
+  http://127.0.0.1:5000/dashboard/
+  ```
 
-Live Capture
-Click "Start" on the dashboard to capture live traffic from your network interface.
+---
 
-Alerts appear in real‑time.
+## 🧪 Testing the System
 
-Synthetic Attack PCAP
-You can generate a test PCAP with:
+**Upload a PCAP**
+- Go to `/upload/` and select a PCAP file
+- The system extracts flows, runs predictions, and displays results
 
-bash
-python generate_attack_pcap.py   # creates attack.pcap
-Then upload it – you should see DDoS alerts.
+**Live Capture**
+- Click "Start" on the dashboard to capture live traffic from your network interface
+- Alerts appear in real-time
 
-📊 Model Performance
-Model	Accuracy	Macro F1	AUC‑ROC
-Random Forest (tuned)	99.54%	0.9954	–
-XGBoost	99.40%	0.9940	–
-Isolation Forest	51.47%	0.3689	0.8017
-Trained on CIC‑IDS2017 flow dataset (225k samples).
+**Synthetic Attack PCAP**
+- Generate a test PCAP with:
+  ```bash
+  python generate_attack_pcap.py   # creates attack.pcap
+  ```
+- Upload it – you should see DDoS alerts
 
-🗂️ Project Structure
-text
+---
+
+## 📊 Model Performance
+
+| Model | Accuracy | Macro F1 | AUC-ROC |
+|-------|----------|----------|---------|
+| Random Forest (tuned) | 99.54% | 0.9954 | – |
+| XGBoost | 99.40% | 0.9940 | – |
+| Isolation Forest | 51.47% | 0.3689 | 0.8017 |
+
+*Trained on CIC-IDS2017 flow dataset (225k samples).*
+
+---
+
+## 🗂️ Project Structure
+
+```
 ids-webapp/
 ├── app/
 │   ├── routes/          # Flask blueprints (upload, live, dashboard)
@@ -113,41 +129,51 @@ ids-webapp/
 │   ├── templates/       # HTML templates (dark dashboard)
 │   └── static/          # CSS/JS (if any)
 ├── data/
-│   ├── models/          # Pre‑trained models and scaler
+│   ├── models/          # Pre-trained models and scaler
 │   ├── uploads/         # Uploaded PCAPs
 │   └── ids.db           # SQLite database
 ├── logs/                # Rotating log files
-├── docker/              # Dockerfile & docker‑compose (optional)
+├── docker/              # Dockerfile & docker-compose (optional)
 ├── requirements.txt
 ├── run.py
 └── README.md
-🤝 Contributing
+```
+
+---
+
+## 🤝 Contributing
+
 Contributions are welcome! Please open an issue or submit a pull request.
 
-Fork the repository.
+- Fork the repository
+- Create a feature branch
+- Commit your changes
+- Push and open a PR
 
-Create a feature branch.
+---
 
-Commit your changes.
+## 📜 License
 
-Push and open a PR.
-
-📜 License
 This project is licensed under the MIT License – see the LICENSE file for details.
 
-🙌 Acknowledgements
-CIC‑IDS2017 Dataset – University of New Brunswick.
+---
 
-Scapy – Packet manipulation library.
+## 🙌 Acknowledgements
 
-Chart.js – Beautiful charts.
+- **CIC-IDS2017 Dataset** – University of New Brunswick
+- **Scapy** – Packet manipulation library
+- **Chart.js** – Beautiful charts
 
-📞 Contact
-Author: Cyborg001-code
+---
 
-GitHub: Cyborg001-code
+## 📞 Contact
 
-Project Link: https://github.com/Cyborg001-code/ids-webapp
+- **Author:** Cyborg001-code
+- **GitHub:** [Cyborg001-code](https://github.com/Cyborg001-code)
+- **Project Link:** https://github.com/Cyborg001-code/ids-webapp
 
-⭐ Show Your Support
+---
+
+## ⭐ Show Your Support
+
 Give a ⭐ if this project helped you!
