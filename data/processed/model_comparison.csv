@@ -1,0 +1,5 @@
+,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted,auc_roc
+RF Baseline,0.9953,0.9953,0.9952,0.9953,0.9953,0.9953,0.9953,
+RF Tuned,0.9954,0.9954,0.9954,0.9954,0.9954,0.9954,0.9954,
+XGBoost,0.994,0.9941,0.9939,0.994,0.994,0.994,0.994,
+Isolation Forest,0.5147,0.4621,0.4939,0.3689,0.4647,0.5147,0.3826,0.8017

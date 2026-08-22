@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Database
+data/ids.db
+data/ids.db-journal
+
+# Logs
+logs/*.log
+*.log
+
+# Uploaded PCAPs (you may keep them, but they can be large)
+data/uploads/*.pcap
+data/uploads/*.pcapng
+
+# Raw datasets (too large for GitHub)
+data/raw/*.csv
+data/raw/*.zip
+
+# Model files (optional – if you want to include them, use Git LFS)
+# data/models/*.pkl
+# But if you want to include trained models, uncomment the line below:
+# !data/models/random_forest_tuned_full.pkl
+# !data/models/scaler_full.pkl
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS junk
+Thumbs.db
+.DS_Store

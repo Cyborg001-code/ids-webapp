@@ -1,0 +1,13 @@
+feature,importance
+avg_packet_size,0.8652972
+byte_count,0.07259503
+tcp_ack_count,0.021863947
+duration,0.012045854
+packet_rate,0.006900118
+tcp_syn_count,0.0048483745
+interarrival_std,0.0046757897
+packet_count,0.004430425
+tcp_fin_count,0.002601875
+interarrival_mean,0.0024880557
+byte_rate,0.002253296
+tcp_rst_count,0.0
