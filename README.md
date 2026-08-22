@@ -151,12 +151,6 @@ Contributions are welcome! Please open an issue or submit a pull request.
 
 ---
 
-## 📜 License
-
-This project is licensed under the MIT License – see the LICENSE file for details.
-
----
-
 ## 🙌 Acknowledgements
 
 - **CIC-IDS2017 Dataset** – University of New Brunswick
