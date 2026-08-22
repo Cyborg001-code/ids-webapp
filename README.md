@@ -2,10 +2,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-2.3.x-lightgrey?logo=flask)](https://flask.palletsprojects.com/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![GitHub last commit](https://img.shields.io/github/last-commit/Cyborg001-code/ids-webapp)](https://github.com/Cyborg001-code/ids-webapp/commits/main)
 [![GitHub repo size](https://img.shields.io/github/repo-size/Cyborg001-code/ids-webapp)](https://github.com/Cyborg001-code/ids-webapp)
-[![GitHub stars](https://img.shields.io/github/stars/Cyborg001-code/ids-webapp?style=social)](https://github.com/Cyborg001-code/ids-webapp/stargazers)
 
 ---
 
@@ -63,16 +60,18 @@ A **local, self‑contained Intrusion Detection System (IDS)** that analyzes net
 git clone https://github.com/Cyborg001-code/ids-webapp.git
 cd ids-webapp
 
-2. Create and activate a virtual environment
+### 2. Create and activate a virtual environment
 bash
 python -m venv venv
 source venv/bin/activate      # Linux/Mac
 # or
 venv\Scripts\activate          # Windows
-3. Install dependencies
+
+### 3. Install dependencies
 bash
 pip install -r requirements.txt
-4. Run the application
+
+### 4. Run the application
 bash
 python run.py
 5. Open your browser
