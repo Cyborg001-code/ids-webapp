@@ -1,0 +1,67 @@
+/* upload.css – Clean upload page design */
+body {
+    background: #0a0e17;
+    color: #e0e6f0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 40px;
+}
+.upload-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    padding: 2rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+.upload-card h1 {
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+.upload-card .form-control {
+    background: #1a1f2e;
+    border-color: #333;
+    color: #fff;
+}
+.upload-card .form-control:focus {
+    border-color: #00f5d4;
+    box-shadow: 0 0 0 0.25rem rgba(0, 245, 212, 0.25);
+}
+.btn-upload {
+    background: #00f5d4;
+    color: #0a0e17;
+    border: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.btn-upload:hover {
+    background: #00d4b8;
+    box-shadow: 0 0 20px #00f5d4;
+}
+.progress {
+    height: 8px;
+    background: #1a1f2e;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.progress-bar {
+    background: linear-gradient(90deg, #00f5d4, #00b4d8);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+.alert-feedback {
+    margin-top: 1.5rem;
+}
+.alert-feedback pre {
+    background: #0a0e17;
+    color: #e0e6f0;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-top: 0.5rem;
+    max-height: 300px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
