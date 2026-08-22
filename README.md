@@ -24,7 +24,7 @@ A **local, self-contained Intrusion Detection System (IDS)** that analyzes netwo
 
 | Dashboard | Alerts Table |
 |:---:|:---:|
-| <img src="https://via.placeholder.com/800x400?text=Dark+Dashboard+with+Charts" alt="Dashboard" width="400"> | <img src="https://via.placeholder.com/800x400?text=Alerts+Table" alt="Alerts" width="400"> |
+| <img src="screenshots/dashboard.jpg" alt="Dashboard" width="400"> | <img src="screenshots/alerts.jpg" alt="Alerts" width="400"> |
 | *Live traffic charts and attack statistics* | *Recent alerts with severity and confidence* |
 
 ---
